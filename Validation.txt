@@ -1,0 +1,13 @@
+﻿NPC Clothing 1.3.0   |   Image 1.0.2.1
+The two random selectors filter the game's temporary list and 256-bit mask.
+Singletons and all-blocked requests pass on to the ordinary appearance check.
+Explicit story looks first try the same wardrobe. If no approved preset is
+available, the live handler tries same-sex garments from a shared library.
+It verifies the component list before use. Live tracking covers up to 64
+recent scripted actors for 120 seconds. Up to 24 composed looks are retained
+per session. A failed combination or a full cache can leave the original.
+Unknown labels, variants, custom compositions and videos may evade filtering.
+Offline tests cannot confirm visual coverage, fit, performance or other runners.
+VODKA was the only installed runner. Verify in game before wider distribution.
+36,070 set IDs. One conflict kept uncertain. 12,004 garment/category pairs.
+2,459 street and boat requests. 55 scripted or service outfit fixtures.

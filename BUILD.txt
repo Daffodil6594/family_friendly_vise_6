@@ -1,0 +1,9 @@
+﻿Windows x64 with Rust MSVC. In Developer\protagonist-swap-mod-main\source run
+cargo test --locked --release -- --test-threads=1
+cargo build --locked --release
+Copy target\release\protagonist_swap.dll as protagonist-swap.dll.
+Use the default features. The optional field-study feature is diagnostic.
+The ignored selector_sites test also needs the original local game image.
+Generated tables are embedded. Optional offline audits need the local game
+archives, indexes, catalogue and recorded sessions. Only numeric regression
+fixtures are included. No game models or recordings are required to build.
