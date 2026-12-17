@@ -134,19 +134,18 @@ pending upstream.
 - [ ] Work through `CLEANUP.md` (drop `field-study` from release
       builds; resolve winmm-proxy vs mods-folder decision once VISE
       integration is settled).
-- [ ] Update `README.md` filter table if categories change (Phase 1).
+- [ ] Update `README.md` filter table if categories change.
 - [ ] Bump version, regenerate `SHA256.txt` / `Validation.txt`.
 
 ## Open questions
 
 1. Exact acceptable-minimum definition per sex (Phase 0 mask).
-2. New bit vs reusing bit 8 for male torso (Phase 1).
-3. Which skip mechanism for Phase 3a — auto-press (A) or fast-forward
+2. Which skip mechanism for Phase 2a — auto-press (A) or fast-forward
    (B)? Needs the RVA research session first.
-4. Does the player get donor-based substitution in story scenes, or
-   wardrobe-only? (Phase 2.)
-5. Which VISE.NET integration shape — coexist first, managed UI later?
-   (Phase 4.)
+3. Does the player get donor-based substitution in story scenes, or
+   wardrobe-only? (Phase 1.)
+4. Which VISE.NET integration shape — coexist first, managed UI later?
+   (Phase 3.)
 
 ## Working agreement
 
