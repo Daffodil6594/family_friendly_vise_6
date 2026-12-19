@@ -78,7 +78,7 @@ pub fn story() -> bool {
     STORY.load(Relaxed)
 }
 pub const ALL_RULES: usize = 0x1fff;
-pub const BASE_RULES: usize = 0x1cff;
+pub const BASE_RULES: usize = 0x10C2;
 static BLOCK: AtomicUsize = AtomicUsize::new(BASE_RULES);
 pub fn rules() -> usize {
     BLOCK.load(Relaxed)
